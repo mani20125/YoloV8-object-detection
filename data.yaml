@@ -1,0 +1,12 @@
+names:
+- fin-segments
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: fin-segmentation
+  url: https://universe.roboflow.com/pranavi-u3lyg/fin-segmentation/dataset/1
+  version: 1
+  workspace: pranavi-u3lyg
+test: test/images
+train: train/images
+val: valid/images
